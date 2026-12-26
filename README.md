@@ -2,9 +2,9 @@
 
 **粘贴节点链接，一键生成能直接导入 Clash Meta 的完整配置。不用手写 YAML，不用对空格。**
 
-<img width="1026" height="582" alt="image" src="https://github.com/user-attachments/assets/1ec84697-7a66-4f80-a052-4bc5197bf36e" />
+![界面截图](微信图片_20261226171252_1133_18.jpg)
 
-<!-- 截图占位：发布前把 App 主界面截图放到 screenshots/main.png -->
+
 
 ## 这是什么
 
